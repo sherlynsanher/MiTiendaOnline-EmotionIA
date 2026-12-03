@@ -1,0 +1,6 @@
+﻿mis_imagenes/
+prueba_imagenes/
+mis_imagenes_descartadas/
+resultados/
+*.zip
+__pycache__/
